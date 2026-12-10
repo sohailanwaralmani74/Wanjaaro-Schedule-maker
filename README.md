@@ -30,6 +30,6 @@ This generates a static production bundle in `dist/` containing root HTML entry 
 ## Deploying to GitHub Pages
 
 1. Push this repository to GitHub with `main` as your default branch.
-2. Open **Settings → Pages** in your GitHub repository and set **Source** to **GitHub Actions**.
-3. Every push to `main` automatically runs `.github/workflows/deploy.yml`, detects your GitHub Pages base path and URL (project subpath or custom domain), rewrites `sitemap.xml`, `robots.txt`, and canonical metadata for your live domain, and deploys `dist/`.
+2. Wait for the **Deploy to GitHub Pages** workflow in **Actions** to finish publishing the built `dist/` bundle to the `gh-pages` branch.
+3. Open **Settings → Pages** in your GitHub repository, set **Source** to **Deploy from a branch**, and select **`gh-pages`** and **`/ (root)`**.
 4. *(Optional)* To use a custom domain, add your domain name inside `public/CNAME` (e.g., `wanjaaro.com`).
