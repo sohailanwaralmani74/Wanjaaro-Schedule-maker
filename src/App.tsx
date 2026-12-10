@@ -152,12 +152,12 @@ const ScheduleBuilderShell: React.FC<{ onNavigate: (route: PageRoute) => void }>
 
       {/* 3. Main Builder Workspace */}
       <main className="flex-1">
-        <div className="max-w-[1680px] mx-auto px-3 sm:px-5 py-4 flex flex-col lg:flex-row items-start gap-4">
+        <div className="max-w-[1760px] mx-auto px-3 sm:px-5 py-4 flex flex-col lg:flex-row items-start gap-4">
           {/* Desktop Left Column: Left Panel + 160x300 Sidebar Ad */}
-          <div className="no-print hidden lg:flex lg:flex-col gap-4 w-[270px] xl:w-[290px] shrink-0">
+          <div className="no-print hidden lg:flex lg:flex-col gap-4 w-[244px] xl:w-[260px] shrink-0">
             <aside
               aria-label="Quick add, categories, and task library"
-              className="bg-white border border-slate-200 rounded-xl p-4 shadow-xs max-h-[calc(100vh-2rem)] overflow-y-auto workspace-scroll"
+              className="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs max-h-[calc(100vh-2rem)] overflow-y-auto workspace-scroll"
             >
               <LeftPanel />
             </aside>
@@ -180,11 +180,11 @@ const ScheduleBuilderShell: React.FC<{ onNavigate: (route: PageRoute) => void }>
           {/* Desktop Right Column: Right Panel + 160x600 Skyscraper Ad */}
           <div
             id="tour-style-panel"
-            className="no-print hidden lg:flex lg:flex-col gap-4 w-[270px] xl:w-[290px] shrink-0"
+            className="no-print hidden lg:flex lg:flex-col gap-4 w-[244px] xl:w-[260px] shrink-0"
           >
             <aside
               aria-label="Theme, typography, and schedule settings"
-              className="bg-white border border-slate-200 rounded-xl p-4 shadow-xs max-h-[calc(100vh-2rem)] overflow-y-auto workspace-scroll"
+              className="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs max-h-[calc(100vh-2rem)] overflow-y-auto workspace-scroll"
             >
               <RightPanel />
             </aside>

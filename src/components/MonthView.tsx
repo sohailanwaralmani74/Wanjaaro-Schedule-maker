@@ -160,7 +160,7 @@ export const MonthView: React.FC<MonthViewProps> = ({ theme, radiusPx }) => {
 
       {/* Month Grid */}
       <div className="overflow-x-auto workspace-scroll">
-        <div className="min-w-[680px] border rounded-xl overflow-hidden" style={{ borderColor: theme.hourLineColor }}>
+        <div className="min-w-[860px] border rounded-xl overflow-hidden" style={{ borderColor: theme.hourLineColor }}>
           {/* Header Row */}
           <div
             className="grid border-b"

@@ -974,7 +974,15 @@ export const ScheduleCanvas: React.FC<ScheduleCanvasProps> = ({ onOpenAutoGenera
         ) : (
           /* WEEK / DAY INTERACTIVE TIME GRID */
           <div className="overflow-x-auto workspace-scroll">
-            <div className={settings.viewMode === 'week' && displayedDays.length > 3 ? 'min-w-[680px]' : 'w-full'}>
+            <div
+              className="w-full"
+              style={{
+                minWidth:
+                  settings.viewMode === 'week' && displayedDays.length > 3
+                    ? `${64 + displayedDays.length * 124}px`
+                    : undefined,
+              }}
+            >
               {/* Day Headers */}
               <div
                 className="flex border-b sticky top-0 z-20"
