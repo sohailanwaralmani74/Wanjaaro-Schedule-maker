@@ -1,0 +1,6 @@
+{
+  "name": "Schedule Builder",
+  "description": "Build your schedule online in minutes. Drag and drop, customize, and download as PDF or image. Free, no signup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
