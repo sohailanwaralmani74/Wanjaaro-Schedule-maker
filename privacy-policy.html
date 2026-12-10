@@ -59,28 +59,58 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Wanjaaro Schedule Builder Privacy Policy",
-        "url": "https://wanjaaro.com/privacy-policy.html",
-        "description": "Privacy policy detailing on-device IndexedDB storage, client-side exports, and compressed URL share links for Wanjaaro Schedule Builder."
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
+        "@graph": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Wanjaaro Schedule Builder",
-            "item": "https://wanjaaro.com/"
+            "@type": "Organization",
+            "@id": "https://wanjaaro.com/#organization",
+            "name": "Wanjaaro",
+            "url": "https://wanjaaro.com/"
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Privacy Policy",
-            "item": "https://wanjaaro.com/privacy-policy.html"
+            "@type": "WebSite",
+            "@id": "https://wanjaaro.com/#website",
+            "name": "Wanjaaro",
+            "url": "https://wanjaaro.com/",
+            "publisher": {
+              "@id": "https://wanjaaro.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://wanjaaro.com/privacy-policy.html#webpage",
+            "name": "Privacy Policy — Wanjaaro Local Timetable Data",
+            "url": "https://wanjaaro.com/privacy-policy.html",
+            "inLanguage": "en-US",
+            "datePublished": "2026-12-09",
+            "dateModified": "2026-12-10",
+            "description": "Read the Wanjaaro Privacy Policy: your weekly timetables stay stored locally in your device browser via IndexedDB with zero external accounts.",
+            "isPartOf": {
+              "@id": "https://wanjaaro.com/#website"
+            },
+            "publisher": {
+              "@id": "https://wanjaaro.com/#organization"
+            },
+            "breadcrumb": {
+              "@id": "https://wanjaaro.com/privacy-policy.html#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://wanjaaro.com/privacy-policy.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Wanjaaro Schedule Builder",
+                "item": "https://wanjaaro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Privacy Policy",
+                "item": "https://wanjaaro.com/privacy-policy.html"
+              }
+            ]
           }
         ]
       }
